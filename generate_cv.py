@@ -129,7 +129,7 @@ def create_resume():
     story.append(Paragraph("<b>NIKHIL CS</b>", title_style))
     story.append(Paragraph("Python Full Stack Developer", subtitle_style))
     story.append(Paragraph("Chirackal House, Pothanicadu, Ernakulam, Kerala 686671 &nbsp;|&nbsp; +91-7907582224 &nbsp;|&nbsp; <a href=\"mailto:nikhilcs526@gmail.com\" color=\"#1A56DB\"><u>nikhilcs526@gmail.com</u></a> &nbsp;|&nbsp; Open to Remote", contact_style))
-    story.append(Paragraph("<a href=\"https://linkedin.com\" color=\"#1A56DB\"><u>LinkedIn</u></a> &nbsp;|&nbsp; <a href=\"https://github.com/nikhil2224\" color=\"#1A56DB\"><u>GitHub (nikhil2224)</u></a> &nbsp;|&nbsp; <a href=\"https://nikhilcs.dev/\" color=\"#1A56DB\"><u>Portfolio</u></a>", links_style))
+    story.append(Paragraph("<a href=\"https://linkedin.com\" color=\"#1A56DB\"><u>LinkedIn</u></a> &nbsp;|&nbsp; <a href=\"https://github.com/nikhil2224\" color=\"#1A56DB\"><u>GitHub (nikhil2224)</u></a> &nbsp;|&nbsp; <a href=\"https://portfolio-omega-nine-cbq1g21ipj.vercel.app/\" color=\"#1A56DB\"><u>Portfolio</u></a>", links_style))
     
     story.append(HRFlowable(width="100%", thickness=0.6, color=colors.HexColor("#CCCCCC"), spaceBefore=1, spaceAfter=5))
 
